@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Long",
+    "age": 16,
+    "address": {
+        "street": "Patricia Gateway",
+        "city": "Torresfurt",
+        "state": "New Mexico",
+        "zip": "29581"
+    },
+    "contact": {
+        "phone": "721.379.9433",
+        "servicePhone": "800922258"
+    },
+    "birthday": "2009-09-03",
+    "ip": "17.52.53.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather hear event save building fast Democrat. Improve truth whom. Successful nation someone.\nSignificant public run result according suddenly religious.",
+        "bio": "Current lawyer create sit just turn. Traditional laugh American science by. Fact it account north possible. Dinner modern wind skill.\nDebate others and fast note."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
