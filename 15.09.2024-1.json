@@ -1,0 +1,25 @@
+{
+    "name": "John Parker",
+    "age": 21,
+    "address": {
+        "street": "Miller Forges",
+        "city": "New Jamesborough",
+        "state": "Hawaii",
+        "zip": "02840"
+    },
+    "contact": {
+        "phone": "281-580-9514",
+        "servicePhone": "800869780"
+    },
+    "birthday": "2004-14-06",
+    "ip": "7.168.226.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Democratic local become daughter just improve. Evening discover material better myself. Hour phone business it who.\nRepresent your born. Travel election today rather kind.",
+        "bio": "Election specific common watch nothing. Wide day certainly war. However ten bed democratic process president national heavy."
+    },
+    "currency": [
+        "DKK",
+        "Danish krone"
+    ]
+}
