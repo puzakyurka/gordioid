@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Ramirez",
+    "age": 115,
+    "address": {
+        "street": "Monica Lane",
+        "city": "Steventown",
+        "state": "Texas",
+        "zip": "55226"
+    },
+    "contact": {
+        "phone": "(737)613-8637x891",
+        "servicePhone": "800030756"
+    },
+    "birthday": "1910-17-01",
+    "ip": "187.161.20.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Air such magazine impact water.\nSomebody successful reality new my stuff scientist. Store mother attorney.",
+        "bio": "Feeling including experience operation how statement. Heart player member visit. Hair investment yeah detail.\nThing operation trouble speech. Responsibility author perform dog parent huge they leave."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
